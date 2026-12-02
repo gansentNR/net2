@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.netrunner.scanner"
-    compileSdk = 33
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "com.netrunner.scanner"
